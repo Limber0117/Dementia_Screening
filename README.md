@@ -13,5 +13,7 @@ The final prediction can be made by the "main_all.py" file in the 05** folder.
 
 -----------------------
 
-We used the DementiaBank dataset. According to the policy, we cannot republish the dataset. Please refer to https://talkbank.org/dementia/ to access the original dataset. This project only provides our prototype of the proposed framework.
+We used the DementiaBank dataset. According to the policy, we cannot republish the dataset. Please refer to https://talkbank.org/dementia/ to access the original dataset. 
+
+This project only provides our prototype of the proposed framework. The 'datasets' folder holds every intermediate results, which will be generated and maintained automatically by the program.
 
